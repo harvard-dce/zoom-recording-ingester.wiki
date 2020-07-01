@@ -1,4 +1,4 @@
-## Development
+* ## Development
 
 1. Create a dev/test stack by setting your `.env` `STACK_NAME` and `LAMBDA_CODE_BUCKET`
    to unique values, e.g. "myname-zoom-ingester"
@@ -88,7 +88,7 @@ a `DEBUG` evnironment variable in the Lambda function(s) settings.
 Does a bulk `pip-compile` upgrade of all base and function requirements.
 
 
-## dependency changes
+## Dependency Changes
 
 Dependencies for the project as a whole and the individual functions are managed using
 the `pip-tools` command, `pip-compile`. Top-level dependencies are listed in a `.in` file
