@@ -1,4 +1,4 @@
-[Getting Started](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Setup/_edit)
+[Getting Started](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Getting-Started)
 
 [Development Guide](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Development-Guide)
 
