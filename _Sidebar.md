@@ -15,3 +15,5 @@
 # Releases
 
 [Lambda Versions, Release Alias & Initial Code Release](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Lambda-Versions,-Release-Alias-&-Initial-Code-Release)
+
+[Release Process](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Step-by-step-release-process)
