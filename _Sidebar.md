@@ -8,6 +8,8 @@
 
 # Development
 
+[Development Guide](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Development-Guide)
+
 [Dependency Changes](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Dependency-Changes)
 
 # Releases
