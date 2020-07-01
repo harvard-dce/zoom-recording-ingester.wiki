@@ -2,7 +2,7 @@
 
 [Things you will need](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Things-you-will-need)
 
-[Initial Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Setup)
+[Initial Stack Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Stack-Setup)
 
 # Development
 
