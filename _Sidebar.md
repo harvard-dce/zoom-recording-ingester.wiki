@@ -8,6 +8,8 @@
 
 [Example Queue Messages](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Example-Queue-Messages)
 
+[Example Opencast XML](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Example-Opencast-XML)
+
 # Development
 
 [Development Guide](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Development-Guide)
