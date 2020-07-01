@@ -4,6 +4,10 @@
 
 [Initial Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Setup)
 
+# Examples
+
+[Example Queue Messages](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Example-Queue-Messages)
+
 # Development
 
 [Development Guide](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Development-Guide)
