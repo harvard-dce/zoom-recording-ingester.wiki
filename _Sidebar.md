@@ -4,6 +4,8 @@
 
 [Initial Stack Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Stack-Setup)
 
+[Zoom Webhook Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Zoom-Webhook-Setuphttps://github.com/harvard-dce/zoom-recording-ingester/wiki/Zoom-Webhook-Setup)
+
 # Development
 
 [Dependency Changes](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Dependency-Changes)
