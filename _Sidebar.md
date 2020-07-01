@@ -1,8 +1,4 @@
-# Start here!
-
-[Things you will need](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Things-you-will-need)
-
-[Initial Setup](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Setup)
+[Getting Started](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Initial-Setup/_edit)
 
 # Examples
 
