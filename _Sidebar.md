@@ -9,3 +9,5 @@
 [Dependency Changes](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Dependency-Changes)
 
 # Releases
+
+[Lambda Versions, Release Alias & Initial Code Release](https://github.com/harvard-dce/zoom-recording-ingester/wiki/Lambda-Versions,-Release-Alias-&-Initial-Code-Release)
